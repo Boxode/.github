@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a Security Vulnerability
+    url: https://boxode.org/security
+    about: Please report security issues privately via GitHub Security Advisories—never in public issues.
+  - name: Contribution Guide & Ecosystem
+    url: https://boxode.org/contact
+    about: Read our onboarding workflow, repository matrix, and PR quality bar.
+  - name: Follow Updates on X (@BoxodeHQ)
+    url: https://x.com/BoxodeHQ
+    about: Release notes, announcements, and build-in-public updates.
