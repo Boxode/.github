@@ -1,0 +1,7 @@
+{
+  "name": "Boxode CI (pnpm)",
+  "description": "Standard Boxode verification pipeline: frozen pnpm install, strict TypeScript typecheck, lint, production build, and dependency CVE audit.",
+  "iconName": "octicon shield-check",
+  "categories": ["TypeScript", "JavaScript", "Continuous integration"],
+  "filePatterns": ["pnpm-lock.yaml$"]
+}
