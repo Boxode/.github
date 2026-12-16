@@ -1,45 +1,45 @@
-# Boxode Open Source - Código de Conducta (ES)
+# Boxode Open Source — Código de Conducta (ES)
 
-Este proyecto a adoptado el código de conducta de código abierto de Boxode
+Este proyecto ha adoptado el Código de Conducta de código abierto de Boxode.
 
-----
+---
 
-En este código de conducta describe nuestras expectativas para los participantes dentro de la comunidad de <a href="https://www.github.com/Boxode">@Boxode</a>, así como los pasos para denunciar comportamientos inaceptables. Estamos comprometidos en crear una comunidad acogedora e inspiradora para todos. Cualquiera que viole el código de conducta puede ser expulsado de la comunidad.
+Este código de conducta describe nuestras expectativas para los participantes dentro de la comunidad de [@Boxode](https://github.com/Boxode), así como los pasos para reportar comportamientos inaceptables. Estamos comprometidos con construir una comunidad de código abierto acogedora, respetuosa y constructiva para todos.
 
-Nuestra comunidad de código abierto se esfuerza por:
+## Nuestros estándares
 
-* **Ser amable y paciente:** Sabemos que todos tenemos difentes niveles de conocimiento en el ámbito de la programación, y si es posible podremos mejorar juntos.
-* **Ser acogedor:** Estamos en constante esfuerzo para ser una comunidad que agoge y apoya a personas de diferentes origenes e identidades. Entre estos incluye la raza de cualquier miembro, etnia, cultura, origen de nacionalidad, color, clase social y económica , nivel educativo, sexo, orientación sexual, edad, creencias, etc.
-* **Ser considerado:** Recuerde que su trabajo puede ser utilizado por otras personas y usted a su vez dependerá del trabajo de otros. Cualquier decisión que tome acerca de esto puede afectar a los usuarios, colegas e inclusive a usted.
-* **Ser respetuoso:** No todos estaremos de acuerdo todo el tiempo, pero el desacuerdo no es excusa para el mal comportamiento y los malos modales. Todos podemos experimentar alguna frustación de vez en cuando, pero no podemos permitir que sa frustación se convierta en ataque personal.
-* **Ser cuidadoso con las palabras que elija:** Somos una comunidad de profesionales y por ende debemos comportarnos como profesionales. Ser amables con otros. No insultes o menosprecies a otros principiantes. El acoso y otros comportamientos excluyentes no son aceptables. Esto incluye, pero no se limita a:
-    * Amenazas o lenguaje explicito.
-    * Bromas y lenguaje discriminatorio.
-    * Publicar contenido sexual o violento.
-    * Publicar (o amenazar con publicar) la información de identificación de otras personas.
-    * Insultos personales, especialmente aquellos que utilizan términos racistas o sexistas.
-    * Atención sexual no deseada.
-    * Acoso repetido a otros. En general, si alguien le pude que se detenga, entonces deténgase.
-* **Cuando no estemos de acuerdo, trate de entender el porque:** Los desacuerdos suelen suceder todo el tiempo. Es importante que resolvamos los desacuerdos y las opiniones divergentes de manera constructiva. Recuerda que somos diferentes. La fuerza de nuestra comunidad se debe a la diversidad, personas con una alta gama de orígenes. No olvides que el culpar a alguien no llevará a nada. En vez de enforcarse en eso, mejor trate en ayudar a resolver problemas y aprender de los errores.
+Quienes participan en la comunidad de Boxode se esfuerzan por:
+
+- **Ser amables y pacientes:** Las personas colaboradoras tienen distintos niveles de experiencia. Acompañemos el aprendizaje y mantengamos la retroalimentación constructiva.
+- **Ser acogedores:** Nos esforzamos por ser una comunidad que recibe y apoya a personas de cualquier origen e identidad, sin distinción de raza, etnia, cultura, nacionalidad, nivel socioeconómico, formación, identidad o expresión de género, orientación sexual, edad, discapacidad o creencias.
+- **Ser considerados:** Tu trabajo será utilizado por otras personas y tú dependerás del trabajo de otros. Las decisiones deben tomar en cuenta a usuarios, mantenedores y colaboradores.
+- **Ser respetuosos:** Los desacuerdos son naturales en discusiones técnicas, pero nunca son excusa para ataques personales, hostilidad o malos tratos.
+- **Cuidar el lenguaje:** Comportémonos de forma profesional. El acoso y las conductas excluyentes no son aceptables, incluyendo:
+  - Amenazas, intimidación o lenguaje abusivo.
+  - Bromas o comentarios discriminatorios.
+  - Publicar contenido sexualmente explícito o violento.
+  - Publicar (o amenazar con publicar) información privada o de identificación personal de terceros.
+  - Insultos personales, especialmente aquellos con connotaciones racistas, sexistas o discriminatorias.
+  - Atención sexual no deseada.
+  - Acoso reiterado. Si alguien te pide que te detengas, hazlo de inmediato.
+- **Resolver desacuerdos de forma constructiva:** Enfoquémonos en resolver problemas técnicos y aprender de los errores en lugar de buscar culpables.
 
 ## Declaración de diversidad
 
-Animamos a todos a participar y estamos comprometidos a construir una comunidad para todos. Aunque es posible que no podamos satisfacer a todos, todos estamos de acuerdo en que todos son iguales. Cada vez que un participante a cometido un error, esperamos que asuma su responsabilidad por ello. Si alguien ha sido lastimado u ofendido, es nuestra responsabilidad escuchar atenta y respetuosamente, y hacer todo lo posible para corregir el error.
+Animamos a todas las personas a participar y nos comprometemos a construir un ecosistema de código abierto para todos. Cuando alguien comete un error, esperamos que asuma responsabilidad, escuche con respeto y actúe para corregirlo. No toleramos ningún tipo de discriminación.
 
-Si bien esta lista puede ser exhausativa, respetamos explicitamente la diversidad de edad, género, identidad o expresión de género, cultura, etnia, idioma, origen nacional, creecias, profesión, raza, religión, orientación sexual, estado socioeconómico y capacidad ténica. No toleramos ninguna discriminación basada en ninguna de las características protegidas anteriores, incluidos los participantes con discapacidades.
+## Informar sobre un problema
 
-## Informar sobre algún problema
+Si experimentas o presencias un comportamiento inaceptable, repórtalo de forma discreta a través de nuestros canales oficiales en [boxode.org/contact](https://boxode.org/contact) o contactando directamente a los mantenedores de [@Boxode](https://github.com/Boxode).
 
-Si experimentas o es testigo de un comportamiento inaceptable, o si tiene alguna otra inquietud, comuníquese con nosotros a tráves de <a href="mailto:opensource@boxode.org">opensource@boxode.org</a> . Todos los informes enviados se manejarán con discreción. En su informe por favor incluya:
+Por favor incluye:
 
-* Información de contacto.
-* Nombres (reales, apodos, seudónimos) de las personas involucradas. Si hay testigos adicionales, inclúyalos también. El relato de lo que ocurrio y si cree que el incidente continúa. si hay un registro disponible públicamente (ejemplo: correos electrónicos, usuarios, etc), incluya un enlace.
-* Cualquier información adicional que pueda ser útil para hacer más rápido el proceso.
+- Información de contacto.
+- Nombres o usuarios de las personas involucradas y posibles testigos.
+- Descripción de lo ocurrido, si el incidente continúa y enlaces a registros públicos relevantes (issues, pull requests o discusiones).
 
-Después de presentar su informe, una representante se comunicará con usted personalmente. Si la persona que lo esta acosando forma parte del equipo, se abstendrá de manejar su incidente. Luego, un representante avisará el incidente, hará un seguimiento con cualquier pregunta adicional y tomará una decisión sobre cómo responder. Respetaremos las solicitued de confidencialidad con el fin de proteger a las víctimas de abuso.
+Todos los reportes se manejan con discreción y confidencialidad. El equipo de mantenimiento podrá tomar las medidas que considere apropiadas, desde advertencias hasta la expulsión permanente de la comunidad.
 
-Se espera que cualquier persona a la que se le pida que detenga un comportamiento inaceptable lo haa de inmediato. Si un individuo se involucra en un comportamiento inaceptable, el representan te puede tomar cualquier acción que considere apropiada, incluyendo una prohibición permanente de nuestra comunidad sin previo aviso.
+## Atribución
 
-## Gracias
-
-Este código de conducta se basa en el <a href="https://github.com/todogroup/opencodeofconduct">Open Code of Conduct</a> de <a href="https://github.com/todogroup">TODO Group</a>
+Este Código de Conducta está adaptado del [Open Code of Conduct](https://github.com/todogroup/opencodeofconduct) de [TODO Group](https://github.com/todogroup).

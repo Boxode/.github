@@ -1,46 +1,45 @@
-# Boxode Open Source - Code of Conduct (EN)
+# Boxode Open Source — Code of Conduct (EN)
 
-This project has adopted the open source code of conduct of Boxode
+This project has adopted the Boxode Open Source Code of Conduct.
 
-----
+---
 
-This code of conduct outlines our expectations for participants within the <a href="https://www.github.com/Boxode">@Boxode</a> community, as well as the steps for reporting unacceptable behavior. We are committed to creating a welcoming and inspiring community for all. Anyone who violates the code of conduct may be banned from the community.
+This code of conduct outlines our expectations for participants within the [@Boxode](https://github.com/Boxode) community, as well as the steps for reporting unacceptable behavior. We are committed to fostering a welcoming, respectful, and constructive open-source environment for everyone.
 
+## Our Standards
 
-Our open source community strives to:
+Members of the Boxode community strive to:
 
-* **Be kind and patient:** We know that we all have different levels of knowledge in the field of programming, and if possible we can improve together.
-* **Be Welcoming:** We are constantly striving to be a welcoming and supportive community for people of different backgrounds and identities. These include any member's race, ethnicity, culture, national origin, color, social and economic class, educational level, sex, sexual orientation, age, beliefs, etc.
-* **Be considerate:** Remember that your work may be used by other people and you in turn will depend on the work of others. Any decision you make about this may affect users, colleagues and even you.
-* **Be Respectful:** Not everyone will agree all the time, but disagreement is no excuse for bad behavior and bad manners. We can all experience frustration from time to time, but we can't let that frustration turn into a personal attack.
-* **Be careful with the words you choose:** We are a community of professionals and therefore we must conduct ourselves as professionals. Be kind to others. Do not insult or belittle other beginners. Harassment and other exclusionary behaviors are not acceptable. This includes, but is not limited to:
-     * Threats or explicit language.
-     * Jokes and discriminatory language.
-     * Post sexual or violent content.
-     * Post (or threaten to post) other people's identifying information.
-     * Personal insults, especially those that use racist or sexist terms.
-     * Unwanted sexual attention.
-     * Repeated harassment of others. In general, if someone can make you stop, then stop.
-* **When we disagree, try to understand why:** Disagreements happen all the time. It is important that we resolve disagreements and divergent opinions constructively. Remember that we are different. The strength of our community is due to diversity, people with a wide range of origins. Do not forget that blaming someone will not lead to anything. Instead of focusing on that, try to help solve problems and learn from mistakes.
+- **Be kind and patient:** Contributors come from all backgrounds and experience levels. Help others grow and keep feedback constructive.
+- **Be welcoming:** We strive to be a community that welcomes and supports people regardless of background, identity, race, ethnicity, culture, national origin, socioeconomic status, education, gender identity or expression, sexual orientation, age, disability, or beliefs.
+- **Be considerate:** Your work will be used by other people, and you depend on the work of others. Decisions should take users, maintainers, and fellow contributors into account.
+- **Be respectful:** Disagreements are natural in technical discussions, but disagreement is never an excuse for personal attacks, hostility, or poor manners.
+- **Be careful in the words you choose:** Conduct yourself professionally. Harassment and exclusionary behavior are not acceptable, including:
+  - Threats, intimidation, or abusive language.
+  - Discriminatory jokes or derogatory remarks.
+  - Publishing sexually explicit or violent content.
+  - Publishing (or threatening to publish) others' private or identifying information (doxxing).
+  - Personal insults, especially those using racist, sexist, or discriminatory terms.
+  - Unwelcome sexual attention.
+  - Repeated harassment. If someone asks you to stop, stop immediately.
+- **Resolve disagreements constructively:** Focus on solving technical problems and learning from mistakes rather than assigning blame.
 
 ## Diversity Statement
 
-We encourage everyone to participate and are committed to building a community for everyone. Although we may not be able to satisfy everyone, we all agree that everyone is the same. Every time a participant has made a mistake, we expect them to take responsibility for it. If someone has been hurt or offended, it is our responsibility to listen carefully and respectfully, and to do everything possible to correct the mistake.
+We encourage everyone to participate and are committed to building an open-source ecosystem for all. When mistakes happen, we expect participants to take responsibility, listen respectfully, and work to make things right. We do not tolerate discrimination based on any protected characteristic.
 
-While this list may be exhaustive, we explicitly respect diversity in age, gender, gender identity or expression, culture, ethnicity, language, national origin, creed, profession, race, religion, sexual orientation, socioeconomic status, and technical ability. We do not tolerate any discrimination based on any of the above protected characteristics, including participants with disabilities.
+## Reporting a Problem
 
-## Report a problem
+If you experience or witness unacceptable behavior, please report it discreetly through our official contact channels at [boxode.org/contact](https://boxode.org/contact) or via a private message to the organization maintainers at [@Boxode](https://github.com/Boxode).
 
-If you experience or witness unacceptable behavior, or have any other concerns, please contact us at <a href="mailto:opensource@boxode.org">opensource@boxode.org</a> . All submitted reports will be handled with discretion. In your report please include:
+Please include:
 
-* Contact information.
-* Names (real, nicknames, pseudonyms) of the people involved. If there are additional witnesses, include them as well. The account of what happened and whether you believe the incident is continuing. if a record is publicly available (example: emails, users, etc), include a link.
-* Any additional information that may be useful to speed up the process.
+- Your contact information.
+- Names or handles of the people involved and any witnesses.
+- A description of what happened, whether the behavior is ongoing, and links to any relevant public records (issues, pull requests, discussions).
 
-After submitting your report, a representative will contact you personally. If the person harassing you is part of the team, they will refrain from handling your incident. A representative will then report the incident, follow up with any additional questions, and make a decision on how to respond. We will honor requests for confidentiality in order to protect victims of abuse.
+All reports are handled with discretion and confidentiality. Maintainers may take any action deemed appropriate, including warnings or permanent removal from the community.
 
-Anyone asked to stop unacceptable behavior is expected to do so immediately. If an individual engages in unacceptable behavior, the representative may take any action he deems appropriate, including a permanent ban from our community without notice.
+## Attribution
 
-## Thanks
-
-This code of conduct is based on the <a href="https://github.com/todogroup/opencodeofconduct">Open Code of Conduct</a> of <a href="https://github.com/todogroup" >TODO Group</a>
+This Code of Conduct is adapted from the [Open Code of Conduct](https://github.com/todogroup/opencodeofconduct) by the [TODO Group](https://github.com/todogroup).
