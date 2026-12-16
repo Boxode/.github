@@ -1,7 +1,14 @@
-## FOUNDERS
+# Founders & Stewardship
 
-Esta empresa esta creada y asociada a <a href="https://www.github.com/FabianHMzz">@FabianHMzz</a>. Todos los enlaces y correos electrónicos asociados a esta empresa son parte de los registros de los dominios <a href="https://www.fabianhmz.dev" target="_blank" rel="noreferrer noopener"><code>fabianhmz.dev</code></a> y <a href="https://www.boxode.org/"><code>boxode.org</code></a> y todas sus variantes.
+**Boxode** is an independent open-source software division founded and stewarded by **Fabian Hermar** ([@FabianHermar](https://github.com/FabianHermar)).
 
-<code>Founder and CEO:</code><a href="https://www.github.com/FabianHMzz"><code>Fabián Martínez</code></a>
+## Official Properties
 
-<code>Co-founder:</code><a href="https://github.com/Spartan2502"><code>Alejandro Orbe</code></a>
+- **Website:** [boxode.org](https://boxode.org)
+- **GitHub Organization:** [github.com/Boxode](https://github.com/Boxode)
+- **X (Twitter):** [@BoxodeHQ](https://x.com/BoxodeHQ)
+- **Ecosystem Domains:** [duneui.dev](https://duneui.dev) · [ccut.app](https://ccut.app) · [getlooma.one](https://getlooma.one)
+
+## Leadership
+
+- **Founder & Lead Maintainer:** [Fabian Hermar](https://github.com/FabianHermar)
