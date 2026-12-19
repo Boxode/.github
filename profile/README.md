@@ -29,7 +29,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **[DuneUI](https://duneui.dev)** | 600+ semantic, zero-runtime UI components across 60 categories built natively for Tailwind CSS v4. | Tailwind CSS v4 · Astro · TypeScript | MIT | [Site](https://duneui.dev) · [Repo](https://github.com/FabianHermar/DuneUI) |
 | **[DuneUI Icons](https://duneui.dev/icons)** | 1,818 sculpted 24×24 geometric SVG glyphs (606 icons × 3 optical styles: Outline, Duotone, Editorial Two-Tone). | SVG · 24×24 Grid · Framework Agnostic | MIT | [Site](https://duneui.dev/icons) · [Repo](https://github.com/FabianHermar/neoicons) |
-| **[ClearCut Studio](https://ccut.app)** | In-browser WebAssembly image editor & BYOK multi-provider AI creative studio with 0 KB uploaded to external servers. | WebAssembly · On-Device ONNX · BYOK AI · PWA | MIT | [App](https://ccut.app) · [Repo](https://github.com/FabianHermar/clearcut-studio) |
+| **[ClearCut Studio](https://ccut.app)** | In-browser WebAssembly image editor & BYOK multi-provider AI creative studio with 0 KB uploaded to external servers. | WebAssembly · On-Device ONNX · BYOK AI · PWA | PolyForm Noncommercial | [App](https://ccut.app) · [Repo](https://github.com/FabianHermar/clearcut-studio) |
 | **[Looma One](https://getlooma.one)** | Offline-first cross-platform productivity suite (Docs, Sheets, Slides) engineered for native speed and local file sovereignty. | Rust · Tauri v2 · React Canvas | Open Core | [Site](https://getlooma.one) · [Org](https://github.com/Boxode) |
 
 ### Engineering Standards
